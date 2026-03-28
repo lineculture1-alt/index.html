@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>당신을 초대합니다</title>
+    <style>
+        /* 기본 스타일 설정 */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+            background-color: #f9f9f7;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* 초대장 카드 컨테이너 */
+        .invitation-card {
+            background-color: #ffffff;
+            width: 90%;
+            max-width: 450px;
+            padding: 40px 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid #eee;
+        }
+
+        /* 상단 장식 라인 */
+        .decor-line {
+            width: 50px;
+            height: 2px;
+            background-color: #d4af37; /* 골드 포인트 */
+            margin: 0 auto 20px;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .main-text {
+            line-height: 1.8;
+            font-size: 1.05rem;
+            margin-bottom: 40px;
+            word-break: keep-all;
+        }
+
+        .info-section {
+            background-color: #fafafa;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .info-item {
+            margin-bottom: 15px;
+        }
+
+        .info-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .label {
+            display: block;
+            font-size: 0.8rem;
+            color: #999;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .value {
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        /* 버튼 스타일 */
+        .btn-map {
+            display: inline-block;
+            background-color: #333;
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            transition: background-color 0.3s;
+        }
+
+        .btn-map:hover {
+            background-color: #555;
+        }
+
+        /* 푸터 메시지 */
+        .footer-msg {
+            margin-top: 40px;
+            font-size: 0.85rem;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="invitation-card">
+        <div class="decor-line"></div>
+        <h1>INVITATION</h1>
+        
+        <div class="main-text">
+            함께하는 소중한 시간을 위해<br>
+            정성스럽게 자리를 마련했습니다.<br>
+            부디 참석하시어 자리를 빛내주세요.
+        </div>
+
+        <div class="info-section">
+            <div class="info-item">
+                <span class="label">DATE</span>
+                <span class="value">2026년 5월 20일 오후 6시</span>
+            </div>
+            <div class="info-item">
+                <span class="label">LOCATION</span>
+                <span class="value">포시즌스 호텔 서울, 그랜드 볼룸</span>
+            </div>
+        </div>
+
+        <a href="https://maps.google.com" target="_blank" class="btn-map">지도 보기</a>
+
+        <div class="footer-msg">
+            감사합니다.
+        </div>
+    </div>
+
+</body>
+</html>
